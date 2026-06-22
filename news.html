@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Новости — Мир Танков</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="display:flex; align-items:center; gap:8px; color:inherit;"><i class="fas fa-tank"></i> Мир Танков</a></div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="news.html" class="active">Новости</a>
+                <a href="guides.html">Руководство</a>
+                <a href="community.html">Сообщества</a>
+                <a href="tanks.html">Танки</a>
+            </nav>
+            <div class="header-actions">
+                <input type="text" placeholder="Поиск..." id="globalSearch" />
+                <i class="fas fa-user" id="userIcon"></i>
+            </div>
+        </header>
+
+        <nav class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span class="current">Новости</span>
+        </nav>
+
+        <main class="page-content">
+            <div class="section-title"><i class="fas fa-newspaper"></i> Все новости</div>
+            <div class="card-grid" id="newsGridFull"></div>
+        </main>
+
+        <footer class="footer">
+            <div>© 2026 Мир Танков. Все права защищены.</div>
+            <div class="footer-links">
+                <a href="support.html">Техподдержка</a>
+                <a href="feedback.html">Обратная связь</a>
+                <a href="license.html">Лицензионное соглашение</a>
+            </div>
+            <div class="footer-social">
+                <i class="fab fa-telegram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-discord"></i>
+            </div>
+        </footer>
+    </div>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="authClose">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="login">Логин</label>
+                    <input type="text" id="login" placeholder="Введите логин" required />
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" required />
+                </div>
+                <button type="submit" class="submit-btn">Войти</button>
+            </form>
+            <p id="authMessage" style="margin-top:12px; color:#f5c842;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

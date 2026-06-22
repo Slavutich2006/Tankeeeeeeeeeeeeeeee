@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мир Танков — главная</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ХЕДЕР -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-tank"></i> Мир Танков
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Главная</a>
+                <a href="news.html">Новости</a>
+                <a href="guides.html">Руководство</a>
+                <a href="community.html">Сообщества</a>
+                <a href="tanks.html">Танки</a>
+            </nav>
+            <div class="header-actions">
+                <input type="text" placeholder="Поиск..." id="globalSearch" />
+                <i class="fas fa-user" id="userIcon"></i>
+            </div>
+        </header>
+
+        <!-- ХЛЕБНЫЕ КРОШКИ (на главной не показываем) -->
+
+        <!-- КОНТЕНТ -->
+        <main class="page-content">
+            <!-- БАННЕР -->
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Битва <span>начинается</span> здесь</h1>
+                    <p>Стань легендой на полях сражений. Исследуй технику, улучшай экипаж и доминируй в бою.</p>
+                    <a href="https://lesta.ru/registration/ru/?game=wot&autodownload=off&style=dark&pub_id=cmenuyandex.by&sid=SIDFnTr84c7PYzvrgf4NPO0qxys1Xgf64BXO76rx_Cq_3GwVGpJhTdZqm-AU8GlJi9pW1N5tGA8iOXqwHyU300_SDRhrKCoOU1kqRKQc6KlQNfh2ogfForTMcDfEjbf377I5UhBZhYd3UgalyD2JIkfzs8&enctid=djev115v0i90&lpsn=WoT+WGNR+reg+RU+SOI+-+Portal_lesta&foris=0&teclient=1782058526528072418" class="hero-btn" target="_blank">В бой!</a>
+                </div>
+                <div class="hero-img">
+                    <i class="fas fa-trophy"></i>
+                </div>
+            </section>
+
+            <!-- НОВОСТИ -->
+            <div class="section-title"><i class="fas fa-newspaper"></i> Последние новости</div>
+            <div class="card-grid" id="newsGrid"></div>
+
+            <!-- ТАБЛИЦА СТАТИСТИКИ -->
+            <div class="section-title"><i class="fas fa-chart-simple"></i> Статистика игроков</div>
+            <div class="stat-table-wrap">
+                <table class="stat-table">
+                    <thead>
+                        <tr>
+                            <th>Игрок</th>
+                            <th>Бои</th>
+                            <th>Урон / бой</th>
+                            <th>WN8</th>
+                            <th>Победы %</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="highlight">LeBwa</span></td><td>12 430</td><td>2 850</td><td>2 450</td><td>58.2%</td></tr>
+                        <tr><td>Снайпер_77</td><td>8 210</td><td>2 100</td><td>1 870</td><td>54.1%</td></tr>
+                        <tr><td>Танкист_2025</td><td>5 670</td><td>1 780</td><td>1 550</td><td>51.8%</td></tr>
+                        <tr><td>Стальной_Кулак</td><td>3 450</td><td>2 340</td><td>2 010</td><td>56.7%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- СБОРОЧНЫЙ ЦЕХ -->
+            <section class="assembly-block">
+                <div class="assembly-info">
+                    <h3><i class="fas fa-gear"></i> Сборочный цех</h3>
+                    <div class="date">11 мая — 15 июня</div>
+                    <p>Встречай первый в истории цеха средний танк <strong>OTAC LK-7605</strong>. 152-мм орудия, отличная динамика, бронированная башня — это будет просто бомба!</p>
+                </div>
+                <div>
+                    <a href="assembly.html" class="assembly-btn">Подробнее</a>
+                </div>
+            </section>
+
+            <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
+            <div class="feedback-form">
+                <h3><i class="fas fa-envelope"></i> Обратная связь</h3>
+                <form id="feedbackForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" placeholder="Иван" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="ivan@example.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" placeholder="Поделитесь своим мнением..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить</button>
+                </form>
+                <p id="formFeedback" style="margin-top:12px; font-weight:500;"></p>
+            </div>
+        </main>
+
+        <!-- ФУТЕР -->
+        <footer class="footer">
+            <div>© 2026 Мир Танков. Все права защищены.</div>
+            <div class="footer-links">
+                <a href="support.html">Техподдержка</a>
+                <a href="feedback.html">Обратная связь</a>
+                <a href="license.html">Лицензионное соглашение</a>
+            </div>
+            <div class="footer-social">
+                <i class="fab fa-telegram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-discord"></i>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно авторизации -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="authClose">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="login">Логин</label>
+                    <input type="text" id="login" placeholder="Введите логин" required />
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" required />
+                </div>
+                <button type="submit" class="submit-btn">Войти</button>
+            </form>
+            <p id="authMessage" style="margin-top:12px; color:#f5c842;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

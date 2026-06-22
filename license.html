@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лицензионное соглашение — Мир Танков</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="display:flex; align-items:center; gap:8px; color:inherit;"><i class="fas fa-tank"></i> Мир Танков</a></div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="news.html">Новости</a>
+                <a href="guides.html">Руководство</a>
+                <a href="community.html">Сообщества</a>
+                <a href="tanks.html">Танки</a>
+            </nav>
+            <div class="header-actions">
+                <input type="text" placeholder="Поиск..." id="globalSearch" />
+                <i class="fas fa-user" id="userIcon"></i>
+            </div>
+        </header>
+
+        <nav class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span class="current">Лицензионное соглашение</span>
+        </nav>
+
+        <main class="page-content">
+            <div class="section-title"><i class="fas fa-file-contract"></i> Лицензионное соглашение</div>
+            <div style="background:#171f29; border-radius:24px; padding:30px; border:1px solid #2a313c; max-width:800px;">
+                <p style="color:#bcc9dd; line-height:1.8;">Настоящее лицензионное соглашение является договором между вами и компанией «Мир Танков». Используя данный сайт, вы соглашаетесь со всеми условиями, изложенными ниже.</p>
+                <ul style="color:#c9d2df; margin:20px 0 20px 20px; line-height:1.8;">
+                    <li>Все материалы сайта защищены авторским правом.</li>
+                    <li>Запрещено копирование, распространение или модификация контента без письменного разрешения.</li>
+                    <li>Игровые данные предоставляются «как есть» без каких-либо гарантий.</li>
+                    <li>Компания не несёт ответственности за убытки, возникшие в результате использования сайта.</li>
+                    <li>Мы оставляем за собой право изменять условия соглашения в любое время.</li>
+                </ul>
+                <p style="color:#a5b3c9;">Последнее обновление: 1 июня 2026 г.</p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div>© 2026 Мир Танков. Все права защищены.</div>
+            <div class="footer-links">
+                <a href="support.html">Техподдержка</a>
+                <a href="feedback.html">Обратная связь</a>
+                <a href="license.html">Лицензионное соглашение</a>
+            </div>
+            <div class="footer-social">
+                <i class="fab fa-telegram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-discord"></i>
+            </div>
+        </footer>
+    </div>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="authClose">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="login">Логин</label>
+                    <input type="text" id="login" placeholder="Введите логин" required />
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" required />
+                </div>
+                <button type="submit" class="submit-btn">Войти</button>
+            </form>
+            <p id="authMessage" style="margin-top:12px; color:#f5c842;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
